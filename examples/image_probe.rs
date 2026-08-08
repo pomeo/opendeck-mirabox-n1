@@ -15,7 +15,11 @@ use mirajazz::{
     types::{ImageFormat, ImageMirroring, ImageMode, ImageRotation},
 };
 
-const QUERY: DeviceQuery = DeviceQuery::new(65440, 1, 0x6603, 0x1000);
+const QUERIES: [DeviceQuery; 3] = [
+    DeviceQuery::new(65440, 1, 0x6603, 0x1000),
+    DeviceQuery::new(65440, 1, 0x5548, 0x1002),
+    DeviceQuery::new(65440, 1, 0x0300, 0x3007),
+];
 const KEY_COUNT: usize = 15;
 const ENCODER_COUNT: usize = 3;
 

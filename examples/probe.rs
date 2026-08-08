@@ -16,7 +16,11 @@ use mirajazz::{
     types::DeviceInput,
 };
 
-const QUERY: DeviceQuery = DeviceQuery::new(65440, 1, 0x6603, 0x1000);
+const QUERIES: [DeviceQuery; 3] = [
+    DeviceQuery::new(65440, 1, 0x6603, 0x1000),
+    DeviceQuery::new(65440, 1, 0x5548, 0x1002),
+    DeviceQuery::new(65440, 1, 0x0300, 0x3007),
+];
 
 // Tentative geometry for the N1; only affects buffer sizing, not raw input logging.
 const KEY_COUNT: usize = 15;
